@@ -1,35 +1,13 @@
 # 🧮 DA5401 - Assignment 8: Ensemble Learning for Regression
 
 **Course/Track:** DA5401 — Assignment 8  
-**Name:** — fill in — · **ID/Team:** — fill in —  
-**Date:** 2025-11-10
+**Name:** — Aravindhan Mohanraj — · **Roll Number:** -DA25S006-  
 
 ---
 
 ## 🎯 Objective
 
 Build and compare ensemble methods for **hourly bike demand regression** (`hour.csv`), minimizing prediction error (RMSE). Techniques include **Bagging, Boosting, and Stacking**, contrasted against single-regressor baselines.
-
----
-
-## 📂 Repository Layout (suggested)
-
-```
-assignment-8-ensemble-regression/
-├── notebooks/
-│   └── DA_Assignemnt_8.ipynb
-├── src/
-│   ├── preprocess.py
-│   ├── models.py
-│   └── plots.py
-├── data/
-│   ├── raw/      # hour.csv goes here
-│   └── processed/
-├── reports/
-│   ├── figures/
-│   └── tables/
-└── README.md
-```
 
 ---
 
@@ -136,5 +114,3 @@ jupyter notebook notebooks/DA_Assignemnt_8.ipynb
 - Stacking: base learners = KNN(5), Bagging, Boosting; meta learner = `Ridge(alpha=1.0)`
 
 ---
-
-> Replace **Name/ID** at the top, and drop this file as `README.md` in your repo. If you’d like, I can also export the figures from the notebook into `reports/figures/`.
